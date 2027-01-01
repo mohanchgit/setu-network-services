@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Network services: videos and Packet Tracer files</title>
+<meta name="description" content="Watch a video and download a Packet Tracer file for DHCP, NTP, HTTP, DNS, email and FTP, and see where each one is used in the SETU campus project.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Rubik;font-weight:400 700;font-display:swap;src:url(rubik.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#111a44;--soft:#4a5377;--line:#d5dbf3;--blue:#2340d9;--deep:#182ea8;--pale:#edf0ff;--mark:#ffd23f}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif}
+a{color:var(--blue)}:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.in{max-width:1200px;margin:auto;padding-inline:20px}
+code{font:500 .92em ui-monospace,Consolas,monospace;background:var(--pale);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+header{background:var(--blue);color:#fff;padding-block:40px 44px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:600;margin:0 0 12px;text-wrap:balance}
+header p{margin:0;max-width:58ch;font-size:18px}
+#rack{margin-top:34px}
+#rack p{font-size:16px;margin:0 0 20px}
+#rack ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;border-top:4px solid #fff}
+#rack li{padding-top:22px;position:relative}#rack li::before{content:"";position:absolute;top:0;left:50%;height:22px;border-left:4px solid #fff}
+#rack li.no::before{border-left-style:dotted;opacity:.7}
+#rack a{display:block;height:100%;color:var(--ink);background:#fff;border-radius:10px;padding:14px;text-decoration:none;border:2px solid #fff}
+#rack a:hover{background:var(--mark);border-color:var(--mark)}
+#rack .no a{background:none;color:#fff;border-style:dashed}#rack .no a:hover{background:var(--deep);border-color:#fff}
+#rack b{display:block;font-size:25px;font-weight:600;line-height:1.1;margin-bottom:8px}#rack span{display:block;font-size:15px;line-height:1.4}
+#nav{position:sticky;top:0;z-index:2;background:var(--ink)}#nav .in{display:flex;gap:4px;overflow-x:auto}
+#nav a{color:#d5dbff;text-decoration:none;font-weight:500;padding:12px 16px;min-height:48px;white-space:nowrap}#nav a:hover{color:#fff;background:#26326b}
+#nav a[aria-current]{color:#fff;box-shadow:inset 0 -4px var(--mark)}
+section{padding:44px 0 48px;border-bottom:1px solid var(--line);scroll-margin-top:48px}section:last-child{border:0}
+h2{font-size:40px;line-height:1;font-weight:600;color:var(--blue);margin:0}h2+p{margin:8px 0 24px;color:var(--soft)}
+.g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 44px;align-items:start}
+.v{aspect-ratio:16/9;background:var(--ink);border-radius:12px;overflow:hidden;display:grid;color:#d5dbff}
+.v>*{grid-area:1/1;width:100%;height:100%;border:0}.v p{display:grid;place-content:center;text-align:center;margin:0;padding:20px}
+.dl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;background:var(--mark);color:var(--ink);font-weight:600;text-decoration:none}.btn:hover{background:#ffc400}
+.btn.off{background:var(--pale);color:var(--soft)}
+.dl span{font-size:16px;color:var(--soft)}
+h3{font-size:19px;font-weight:600;margin:24px 0 6px}.t>h3:first-child{margin-top:0}
+.t p{margin:0;max-width:62ch}.t ul,.s ul{margin:0;padding-left:20px}.t li,.s li{margin:5px 0}
+.s{grid-column:1/-1;background:var(--pale);border-radius:12px;padding:22px 24px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:12px 32px}
+.s h3{margin:0 0 6px}.s strong{display:inline-block;background:var(--blue);color:#fff;font-weight:600;padding:3px 11px;border-radius:6px}.s.no strong{background:#fff;color:var(--ink);outline:2px dashed var(--soft);outline-offset:-2px}
+.s div p{margin:10px 0 0;font-size:16px}.s code{background:#fff}.s ul{max-width:78ch}.s .m{margin-top:12px;padding-left:20px}.m a{margin-right:18px;display:inline-block;padding:4px 0}
+footer{background:var(--ink);color:#d5dbff;padding:22px 0;font-size:16px}footer p{margin:0}
+@media(max-width:900px){#rack ul{grid-template-columns:repeat(3,1fr);border:0}#rack li{padding:0}#rack li::before{display:none}.g,.s{grid-template-columns:1fr}}
+@media(max-width:480px){#rack ul{grid-template-columns:repeat(2,1fr)}header{padding-block:28px}section{padding:32px 0}.s{padding:18px 16px}#rack b{font-size:22px}}
+</style></head><body>
+<header><div class="in"><h1>Network services</h1>
+<p>Watch the video, download the Packet Tracer file and try each service yourself. Each section also shows where the SETU campus project uses it.</p>
+<nav id="rack" aria-label="Services in the SETU Data Centre"><p>SETU Data Centre, VLAN 100. Dashed boxes are services that the project does not have.</p><ul></ul></nav></div></header>
+<nav id="nav" aria-label="Services"><div class="in"></div></nav>
+<main class="in"></main>
+<footer><div class="in"><p>To open a .pkt file you need Cisco Packet Tracer. The SETU details follow the nine-step student manuals.</p></div></footer>
+<noscript>This page needs JavaScript.</noscript>
+<script src="youtube-links.js"></script>
+<script src="services.js"></script>
+<script>
+const $=s=>document.querySelector(s), list=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+$('#rack ul').innerHTML=SERVICES.map(s=>`<li class="${s.inSetu?'':'no'}"><a href="#${s.id}"><b>${s.name}</b>${s.inSetu?`<span>${s.server}</span><span>${s.ip}</span>`:'<span>Not in SETU</span>'}</a></li>`).join('');
+$('#nav .in').innerHTML=SERVICES.map(s=>`<a href="#${s.id}">${s.name}</a>`).join('');
+$('main').innerHTML=SERVICES.map(s=>`<section id="${s.id}"><h2>${s.name}</h2><p>${s.full}</p><div class="g">
+<div><div class="v"></div><div class="dl"></div></div>
+<div class="t"><h3>Purpose</h3><p>${s.purpose}</p><h3>Ports</h3><p>${s.ports}</p><h3>Check that it works</h3>${list(s.check)}</div>
+<div class="s ${s.inSetu?'':'no'}"><div><h3>In the SETU project</h3><strong>${s.step}</strong>${s.tasks?`<p>${s.tasks}</p>`:''}</div><div>${list(s.setu)}${s.manuals.length?`<div class="m">${s.manuals.map(n=>`<a href="${MANUALS[n][0]}">${MANUALS[n][1]} (PDF)</a>`).join('')}</div>`:''}</div></div>
+</div></section>`).join('');
+
+/* The video id from any usual YouTube link. null: no link given. '': a link that cannot be read. */
+function video(name){
+  const text=typeof YOUTUBE_LINKS=='string'?YOUTUBE_LINKS:'';
+  const line=text.split('\n').map(l=>l.match(/^\s*([a-z]+)\s*[:=]\s*(.*?)\s*$/i)).find(m=>m&&m[1].toLowerCase()==name.toLowerCase());
+  if(!line||!line[2])return null;
+  return (line[2].match(/(?:youtu\.be\/|[?&]v=|\/(?:embed|shorts|live)\/)([\w-]{11})(?![\w-])/)||[])[1]||'';
+}
+/* Find a file, also when its name was saved as DHCP.mp4 or Dhcp.mp4. Gives null when it is not there. */
+async function find(path){
+  if(location.protocol=='file:')return {url:path};           // a browser cannot check files on a local disk
+  const i=path.lastIndexOf('/')+1,dir=path.slice(0,i),[,n,ext]=path.slice(i).match(/^(.*?)(\.[^.]*)?$/),e=ext||'';
+  const names=[n+e,n.toUpperCase()+e,n[0].toUpperCase()+n.slice(1)+e,n.toUpperCase()+e.toUpperCase()];
+  for(const f of new Set(names)){
+    const url=dir+encodeURIComponent(f);
+    try{const r=await fetch(url,{method:'HEAD'});if(r.ok)return {url,size:+r.headers.get('content-length')}}catch{}
+  }
+  return null;
+}
+const size=b=>b?b<1048576?`${Math.max(1,Math.round(b/1024))} KB`:`${(b/1048576).toFixed(1)} MB`:'';
+for(const s of SERVICES){
+  const box=$(`#${s.id} .v`),dl=$(`#${s.id} .dl`),id=video(s.name);
+  box.innerHTML=id?`<iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0" title="${s.name} video" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+    :`<p>${id===null?`The ${s.name} video is coming soon.`:`The YouTube link for ${s.name} is not complete. Check it in youtube-links.js.`}</p>`;
+  const watch=id?`<a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Watch on YouTube</a>`:'';
+  find(s.pkt).then(f=>dl.innerHTML=(f?`<a class="btn" href="${f.url}" download>Download ${s.name} .pkt file</a><span>${size(f.size)}</span>`:`<span class="btn off">${s.name} .pkt file is not uploaded yet</span>`)+watch);
+}
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const on=a.hash=='#'+e.target.id;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(on){const p=a.parentNode;p.scrollLeft=a.offsetLeft-p.clientWidth/2+a.offsetWidth/2}})}),{rootMargin:'-35% 0px -60% 0px'});
+document.querySelectorAll('section').forEach(x=>io.observe(x));
+if(location.hash)$(location.hash)?.scrollIntoView();
+</script></body></html>
