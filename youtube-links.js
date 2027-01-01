@@ -3,9 +3,9 @@
 const YOUTUBE_LINKS = `
 
 DHCP: https://youtu.be/g1ioxNIoyzo
+DNS: https://youtu.be/5Ms9CPcGyIM
 NTP: https://youtu.be/kv_Htrme9Zo
 HTTP: https://youtu.be/4prJT6bpjM4
-DNS: https://youtu.be/5Ms9CPcGyIM
 Email: https://youtu.be/nEB1zlC6_sg
 FTP: https://youtu.be/ZJXIODym6as
 
