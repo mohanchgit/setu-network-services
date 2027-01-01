@@ -1,4 +1,4 @@
-Cisco Packet Tracer – Network Services Configuration
+**Cisco Packet Tracer – Network Services Configuration**
 1. DHCP – Dynamic Host Configuration Protocol
 Automatically assigns IP addresses and network configuration to client devices.
 
