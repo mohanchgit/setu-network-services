@@ -1,18 +1,27 @@
-**Cisco Packet Tracer – Network Services Configuration**
-1. DHCP – Dynamic Host Configuration Protocol
-Automatically assigns IP addresses and network configuration to client devices.
+# Network services: videos and Packet Tracer files
 
-2. DNS – Domain Name System
-Translates domain names into IP addresses for accessing network resources.
+One page for DHCP, DNS, NTP, HTTP, email and FTP. For each service, students read its purpose, watch a video and download the Packet Tracer file.
 
-3. EMAIL – Electronic Mail Services
-Configures an email server to send and receive messages between users.
+## Change a video or file
 
-4. FTP – File Transfer Protocol
-Enables file uploading and downloading between clients and an FTP server.
+- **Videos:** the six YouTube links are in `youtube-links.js`. Press the pencil button, change a link and commit. Videos must be **Public** or **Unlisted** on YouTube.
+- **Packet Tracer files:** upload a new file to the `pkt` folder with the same name, for example `dhcp.pkt`.
 
-5. HTTP – Hypertext Transfer Protocol
-Hosts and accesses web pages through a web server and client browser.
+## Publish with GitHub Pages
 
-6. NTP – Network Time Protocol
-Synchronizes the clocks of network devices with a centralized time server.
+1. Create a **Public** repository on GitHub.
+2. Choose **Add file**, then **Upload files**. Drag in everything from inside this folder. `index.html` must be at the top level.
+3. Open **Settings**, then **Pages**. Set **Source** to **Deploy from a branch**, choose `main` and `/ (root)`, and press **Save**.
+4. After a few minutes the address of the page appears at the top of the Pages settings.
+
+Test the videos on the published address. YouTube videos can show an error when `index.html` is opened directly from a computer.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `index.html` | The page |
+| `youtube-links.js` | The six YouTube links |
+| `services.js` | The text of each service and the names of the .pkt files |
+| `pkt/` | The Packet Tracer files |
+| `rubik.woff2` | The font |
